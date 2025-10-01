@@ -4,9 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script defer src="classLibraryManagement.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="feedback.js"></script>
 </head>
 <body>
+    <h1>Оставьте отзыв.</h1>
+    <div class="feedbackForm">
+        <textarea name="feedback" id="feedbackId" rows="5" cols="50"></textarea>
+        <!-- <input id="feedbackButtonId" type="button" value="Опубликовать отзыв"> -->
+         <button id="feedbackButtonId">Опубликовать</button>
+    </div>
+    <ul id="feedbackContainerId">
+        <!-- Отзывы будут тут (элементы li) -->
+    </ul>
     
 </body>
 </html>
