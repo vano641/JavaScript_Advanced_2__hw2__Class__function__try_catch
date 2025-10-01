@@ -1,0 +1,45 @@
+
+.feedbackForm{
+    display: flex;
+    gap: 10px;
+}
+
+#feedbackId {
+    width: 360px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#feedbackId:focus {
+  outline: none;
+  box-shadow: 0 0 3px #66afe9;
+}
+
+#feedbackButtonId {
+    padding: 10px;
+    border: 1px solid #2d602b;
+    border-radius: 4px;
+    color: #fff;
+    background-color: #5cb85c;
+    cursor: pointer;
+}
+
+#feedbackButtonId:hover {
+  background-color: #449d44;
+}
+
+#feedbackContainerId {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.newFeedback {
+    width: 360px;
+	background: #fff;
+    font: inherit;
+    box-shadow: 0 6px 10px 0 rgba(0, 0, 0 , .1);
+    border: 0;
+    outline: 0;
+    padding: 22px 18px;
+}
